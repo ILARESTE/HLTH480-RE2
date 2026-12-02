@@ -14,12 +14,6 @@
   Page layout and CSS were generated with Claude (Anthropic).
   The text is based on my own written answers about my experience; AI tools helped refine the wording, and I reviewed and edited it.
   December 2026, Bardia Parand
-
-  HOW TO USE THIS SCAFFOLD
-- Each yellow box (class="todo") is a prompt. Replace the whole <p class="todo">...</p> with your own <p>...</p>.
-- Artifact images go in /images with the file names used below.
-- Target: about 1,000-1,500 words, captions not counted.
-- Before submitting, delete the ".todo" rules at the bottom of the <style> block.
 -->
 
 <style>
@@ -79,6 +73,7 @@ figure{margin:1.5rem 0 0}
 figure img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--white);border:1px solid var(--line);border-radius:6px}
 figcaption{font-family:var(--display);font-size:.9rem;line-height:1.5;color:var(--slate);margin-top:.6rem;padding-left:.85rem;border-left:3px solid var(--sun)}
 figcaption b{color:var(--ink)}
+figure.phone img{aspect-ratio:auto;object-fit:contain;width:auto;max-width:17rem;max-height:34rem;border-radius:1.5rem}
 
 /* ---------- before / after ---------- */
 .shift{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:6px;background:var(--white);margin:0 0 2rem}
@@ -107,11 +102,6 @@ footer p{margin:0 0 .4rem}
   .shift > div + div{border-left:0;border-top:1px solid var(--line)}
 }
 
-.guess{background:#FFF4C2;border-bottom:2px dotted #B8921A;padding:0 .15em}
-.bubble .guess{background:rgba(245,197,66,.25);color:#fff}
-/* ===== DRAFT HELPERS: delete these two rules before submitting ===== */
-.todo{background:#FFF4C2;border:1px dashed #B8921A;border-radius:4px;padding:.55rem .8rem;font-family:var(--display);font-size:.95rem;line-height:1.5;color:#5A460A}
-.bubble .todo{background:rgba(255,255,255,.12);border-color:#F5C542;color:#FFF4C2}
 </style>
 </head>
 <body>
@@ -136,7 +126,7 @@ footer p{margin:0 0 .4rem}
   <main>
 
     <header class="opening">
-      <h1>Sometimes the best thing is not diagnosis </h1>
+      <h1>Sometimes the best thing is not a diagnosis tool</h1>
       <p class="lede">Going into this project, we wanted to build 
         something technically impressive. Talking to the clinicians who 
         actually work with these kids showed us that a simple daily habit 
@@ -147,9 +137,9 @@ footer p{margin:0 0 .4rem}
       <h2>Context</h2>
       <p>For HLTH 480, our group (Team Care) focused on supporting families 
         whose children are stuck on waitlists for pediatric 
-        speech-language therapy (SLP). Rather than locking ourselves into rigid roles 
+        speech-language therapy (SLT). Instead of rigid roles 
         like "the developer" or "the writer," we shared most of the work. 
-        For example, beside completing the tasks, I built the Duolingo-style learning path
+        I built the Duolingo-style learning path
         in our prototype, my teammates were constantly testing and critiquing it, 
         and we all split the writing, PO1 poster design, and presentations across 
         every deliverable.</p>
@@ -179,14 +169,17 @@ footer p{margin:0 0 .4rem}
             just tell us what we wanted to hear. My teammate Maryam ran the interview 
             with the speech-language pathologists (SLPs), and during our in-class 
             partner meetings, we took turns pitching ideas and taking notes on where 
-            our assumptions fell flat.</p>
+            our assumptions fell flat. My part was speaking up 
+            when I disagreed with what someone had written, but also listening 
+            when the pushback was aimed at ideas I liked. After each session, 
+            I wrote down how my own ideas should change based on their feedback.</p>
         <p>Initially, we wanted to build an app that tracked a child's jaw movements 
             and acted almost like a diagnostic aid for SLPs. We assumed clinicians 
             would want more data, but they pushed back pretty quickly. SLPs prefer 
             observing a child's mouth movements directly, and an automated tool could 
             easily reinforce the wrong motor habits. They also pointed out that building 
-            trust with a child is a big part of therapy that software can't replicate. 
-            (something not even our non-tech idea does). What they actually saw as a 
+            trust with a child is a big part of therapy that software can't replicate, 
+            and something not even our non-tech idea does. What they actually saw as a 
             gap was the lack of structured, reliable guidance for parents trying 
             to practice with their kids while sitting on a waitlist.</p>
         <p>That feedback changed what we were building and how we talked about it. 
@@ -196,8 +189,8 @@ footer p{margin:0 0 .4rem}
             they would actually use with their kids ended up being far more valuable 
             than trying to automate clinical judgment (Artifact 1).</p>
         <figure>
-          <img src="./image/JawTrackingInitialThought.png" alt="Early jaw-tracking concept next to the final parent-led practice app">
-          <figcaption><b>Artifact 1.</b> Our early jaw-tracking idea inspired from other products (I personally showed this) </figcaption>
+          <img src="./image/JawTrackingInitialThought.png" alt="Early jaw-tracking app concept">
+          <figcaption><b>Artifact 1.</b> Our early jaw-tracking idea, inspired by existing products. Our team presented this concept, and the SLP feedback on it changed our direction. Shows how listening reshaped what we communicated.</figcaption>
         </figure>
       </article>
 
@@ -207,31 +200,28 @@ footer p{margin:0 0 .4rem}
             <b>Form:</b> spoken and visual &nbsp;&nbsp; 
             <br>
             <b>Audience:</b> SLP community partners, faculty and people from other fields</p>
-        <p>Originally, I came with the mindset that I am only 
-            supposed to cover the technical side of our 
-            prototype at Demo Day. Because most of our group 
+        <p>I was only supposed to cover the technical side 
+            at Demo Day. Because most of our group 
             had to step away to evaluate other teams' projects, 
             it ended up being just me and one teammate running 
             the booth, so we both had to pitch the entire project: 
             the background problem, the literature, both parts of 
             our solution, and how they work together.</p>
         <p>I leaned heavily on the structure we practiced in 
-            class—framing the problem clearly, using plain 
+            class: framing the problem clearly, using plain 
             language, and keeping a logical flow. I walked 
             people through why waitlist delays matter using 
             evidence from the literature, what existing 
             approaches get wrong, and how our app and parent 
-            workshops reinforce each other. The crowd ranged 
-            from SLPs who knew the clinical space inside out 
-            to visitors with zero healthcare background, so 
-            I had to adjust how much detail I gave on the fly. 
+            workshops reinforce each other. With SLPs and visitors with zero 
+            healthcare background in the same crowd, 
+            I had to adjust my detail on the fly. 
             Being able to hold my own when the SLP partners 
             asked tough follow-up questions was honestly one 
             of the best moments of the term for me (Artifact 2).</p>
         <figure>
           <img src="./image/mePresenting.png" alt="Bardia presenting at Demo Day">
-          <figcaption><b>Artifact 2.</b> <span class="guess">
-            Me presenting at Demo Day.</span> Shows spoken communication to a mixed audience.</figcaption>
+          <figcaption><b>Artifact 2.</b> Me presenting at Demo Day. Shows spoken communication to a mixed audience. Shared with permission from anyone else pictured.</figcaption>
         </figure>
       </article>
 
@@ -240,9 +230,7 @@ footer p{margin:0 0 .4rem}
         <p class="context-line"><b>Form:</b> spoken and visual &nbsp;&nbsp; <b>Audience:</b> community partners, TAs and other teams</p>
         <p>Leading up to Demo Day, we did in-class pitches and 
             put together our PO1 poster. Each of us presented our 
-            own section and tracked what confused people or what TAs 
-            and other groups suggested changing, alongside the inline 
-            comments we got on our D and P deliverables. Designing the 
+            own section and noted what confused people. Designing the 
             poster forced us to cut out a lot of background detail so 
             someone walking by could grasp the point quickly. Writing 
             for a short attention span made it obvious how much of our 
@@ -250,7 +238,7 @@ footer p{margin:0 0 .4rem}
             for ourselves (Artifact 3).</p>
         <figure>
           <img src="./image/posterPicture.png" alt="Team Care PO1 poster">
-          <figcaption><b>Artifact 3.</b> <span class="guess">Our PO1 poster. I worked on tech solutions and non-tech solution.</span>.</figcaption>
+          <figcaption><b>Artifact 3.</b> Our PO1 poster. I worked on the tech and non-tech solution sections. Shows written and visual communication.</figcaption>
         </figure>
       </article>
     </section>
@@ -261,30 +249,29 @@ footer p{margin:0 0 .4rem}
       <blockquote class="bubble">
         <p>Collaboration means working with others toward a shared 
             goal and taking collective responsibility for the outcome. 
-            To me, that comes down to accountability—not just hitting 
+            To me, that comes down to accountability. Not just hitting 
             due dates on a calendar, but being reliable to the people 
             counting on your part of the work.</p>
-        <cite>Source: <span class="guess">HLTH 480 table of professional skills and behaviours</span> [2]</cite>
+        <cite>Source: Yessis &amp; Law, HLTH 480 table of professional skills and behaviours [2]</cite>
       </blockquote>
 
       <article class="example">
         <h3>Staying on time because we agreed to</h3>
-        <p>Before T1, we walked around the room to look at posters listing values like "data" and "humility" and picked the ones we wanted to prioritize as a group. That helped set expectations early, and in T1 we wrote a team agreement focused on showing up to meetings and getting drafts done on time. Every Monday—two or three days before our actual deadlines—we read through everyone's sections in the shared doc together and suggested edits.</p>
-        <p>I ended up testing that agreement right at the start of the term. I had just started working full-time as a developer, and between onboarding, sprint planning, and learning JSX from scratch as a health student, I missed our first team meeting. I apologized right away, promised to still finish my section early and tag the group for review, and then fixed the scheduling conflict so it wouldn't happen again. I talked to my manager about catching up on recorded work meetings asynchronously and blocked off dedicated hours for HLTH 480 each week. After that first week, I hit all my internal deadlines and made a habit of flagging blockers early instead of waiting until the night before (Artifact 4).</p>
+        <p>Before T1, we walked around the room to look at posters listing values like "data" and "humility" and picked the ones we wanted to prioritize as a group. That helped set expectations early, and in T1 we wrote a team agreement focused on showing up to meetings and getting drafts done on time. Every Monday, two or three days before our actual deadlines, we read through everyone's sections in the shared doc together and suggested edits.</p>
+        <p>I ended up testing that agreement right at the start of the term. I had just started working full-time as a developer, and between onboarding, sprint planning, and learning JSX from scratch as a health student, I missed our first team meeting. I apologized right away, promised to still finish my section early and tag the group for review, and then fixed the scheduling conflict so it wouldn't happen again. I arranged with my manager to catch up on recorded work meetings and blocked off weekly hours for HLTH 480. After that first week, I hit all my internal deadlines and made a habit of flagging blockers early instead of waiting until the night before (Artifact 4).</p>
         <figure>
           <img src="image/T1Notes.png" alt="Team agreement from T1 and weekly meeting notes">
-          <figcaption><b>Artifact 4.</b> <span class="guess">Our T1 team agreement and a Monday check-in doc.</span> Shows collaboration and accountability.</figcaption>
+          <figcaption><b>Artifact 4.</b> Our T1 team agreement and a Monday check-in doc. Shows collaboration and accountability.</figcaption>
         </figure>
       </article>
 
       <article class="example">
         <h3>Showing up for a teammate</h3>
-        <p>For the most part, our group ran smoothly, so major conflicts rarely 
-            came up. When one teammate had to deal with a family matter and 
+        <p>Our group ran smoothly for the most part. When one teammate had to deal with a family matter and 
             step back from classes temporarily, our first instinct was checking 
             in on how they were doing rather than worrying about their part of the 
-            assignment. We caught them up on missed meetings, shared resources, and 
-            covered what needed to get done so they had some breathing room.</p>
+            assignment. We caught them up on missed meetings and shared resources 
+            so they had some breathing room.</p>
 
         <p>We backed each other up in smaller ways too. 
             During Demo Day, my co-presenter got tied up 
@@ -294,8 +281,7 @@ footer p{margin:0 0 .4rem}
             work pretty transactionally: finish my section, review 
             everyone else's, leave comments, and move on. By the end of the 
             fall, we had genuinely become friends, and helping each other 
-            out felt natural rather than like an obligation 
-            (No pictures provided because of confidentiality. Hope you understand).</p>
+            out felt natural rather than like an obligation </p>
       </article>
     </section>
 
@@ -314,16 +300,19 @@ footer p{margin:0 0 .4rem}
       <h3>Where I struggled</h3>
       <p>The hardest part of the term was managing my workload. I was taking six major courses while working full-time to support myself and my family, and I still wanted grades in the high 90s. What kept me afloat was setting a strict weekly contract with myself and mapping out my schedule every weekend before the week started.</p>
       <h3>What I'd do differently</h3>
-      <p>I wouldn't take six courses on top of a full-time job again. I got through it, but the constant stress wasn't worth it, and having a lighter course load would have let me bring more energy to my team.</p>
+      <p>I wouldn't take six courses on top of a full-time job again. I got through it, but the stress wasn't worth it, and a lighter load would have given my team more of my energy.</p>
     </section>
 
     <section id="connections">
       <h2>Connections and career</h2>
       <dl class="ties">
         <dt>Other courses</dt>
-        <dd><p>CS 430 gave me a framework for building software properly rather than just writing code that works—things like user stories, accessibility, and planning an architecture that can scale. I drew on all of that when designing the app's learning path. HLTH 230 also helped, especially its focus on health informatics policy, which shaped our literature review and came up during our Demo Day Q&amp;A. Next term I'm taking a dedicated policy course, and I want to explore how grassroots tools like ours connect to broader health policy.</p></dd>
+        <dd><p>CS 430 gave me a framework for building software properly rather than just writing code that works, including user stories, accessibility, and planning an architecture that can scale. I drew on all of that when designing the app's learning path (Artifact 5). HLTH 230's focus on health informatics policy shaped our literature review, and next term's policy course is where I want to push that further.</p><figure class="phone">
+          <img src="./image/babbliLearningPath.png" alt="Babbli app learning path with numbered stops, some marked complete">
+          <figcaption><b>Artifact 5.</b> The Duolingo-style learning path I built for our app, Babbli. Each stop is a short practice activity a parent does with their child. Shows my own design work after the SLP feedback.</figcaption>
+        </figure></dd>
         <dt>Work and research</dt>
-        <dd><p>This project also pushed me to reach out to professors of practice in the Faculty of Health, including Dr. Helen Chen and Dr. Plinio Morita, about pursuing an applied software project alongside a master's thesis rather than doing a purely theoretical thesis. Working directly with community partners made me realize I want my graduate work to build practical tools that help underserved families.</p></dd>
+        <dd><p>This project also pushed me to reach out to professors of practice in the Faculty of Health, including Dr. Helen Chen and Dr. Plinio Morita, about pursuing an applied software project alongside a master's thesis rather than doing a purely theoretical thesis.</p></dd>
         <dt>Where I'm headed</dt>
         <dd><p>Long term, I'm aiming for medicine (fingers crossed, hopefully infectious disease) while keeping a master's open as another way into public health. Whether I'm in a clinic or working on health systems, the two habits I practised here carry over directly. Humility means listening closely to patients instead of assuming one standard fix fits everyone, and accountability means following through reliably for both patients and the team around me.</p></dd>
       </dl>
