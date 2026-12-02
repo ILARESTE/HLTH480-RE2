@@ -73,6 +73,7 @@ figure{margin:1.5rem 0 0}
 figure img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--white);border:1px solid var(--line);border-radius:6px}
 figcaption{font-family:var(--display);font-size:.9rem;line-height:1.5;color:var(--slate);margin-top:.6rem;padding-left:.85rem;border-left:3px solid var(--sun)}
 figcaption b{color:var(--ink)}
+figure.phone img{aspect-ratio:auto;object-fit:contain;width:auto;max-width:17rem;max-height:34rem;border-radius:1.5rem}
 
 /* ---------- before / after ---------- */
 .shift{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:6px;background:var(--white);margin:0 0 2rem}
@@ -125,7 +126,7 @@ footer p{margin:0 0 .4rem}
   <main>
 
     <header class="opening">
-      <h1>Sometimes the best thing is not diagnosis </h1>
+      <h1>Sometimes the best thing is not a diagnosis tool</h1>
       <p class="lede">Going into this project, we wanted to build 
         something technically impressive. Talking to the clinicians who 
         actually work with these kids showed us that a simple daily habit 
@@ -168,7 +169,10 @@ footer p{margin:0 0 .4rem}
             just tell us what we wanted to hear. My teammate Maryam ran the interview 
             with the speech-language pathologists (SLPs), and during our in-class 
             partner meetings, we took turns pitching ideas and taking notes on where 
-            our assumptions fell flat.</p>
+            our assumptions fell flat. My part was speaking up 
+            when I disagreed with what someone had written, but also listening 
+            when the pushback was aimed at ideas I liked. After each session, 
+            I wrote down how my own ideas should change based on their feedback.</p>
         <p>Initially, we wanted to build an app that tracked a child's jaw movements 
             and acted almost like a diagnostic aid for SLPs. We assumed clinicians 
             would want more data, but they pushed back pretty quickly. SLPs prefer 
@@ -186,7 +190,7 @@ footer p{margin:0 0 .4rem}
             than trying to automate clinical judgment (Artifact 1).</p>
         <figure>
           <img src="./image/JawTrackingInitialThought.png" alt="Early jaw-tracking app concept">
-          <figcaption><b>Artifact 1.</b> Our early jaw-tracking idea, inspired by existing products. I personally presented this concept, and the SLP feedback on it changed our direction. Shows how listening reshaped what we communicated.</figcaption>
+          <figcaption><b>Artifact 1.</b> Our early jaw-tracking idea, inspired by existing products. Our team presented this concept, and the SLP feedback on it changed our direction. Shows how listening reshaped what we communicated.</figcaption>
         </figure>
       </article>
 
@@ -303,7 +307,10 @@ footer p{margin:0 0 .4rem}
       <h2>Connections and career</h2>
       <dl class="ties">
         <dt>Other courses</dt>
-        <dd><p>CS 430 gave me a framework for building software properly rather than just writing code that works, including user stories, accessibility, and planning an architecture that can scale. I drew on all of that when designing the app's learning path. HLTH 230's focus on health informatics policy shaped our literature review, and next term's policy course is where I want to push that further.</p></dd>
+        <dd><p>CS 430 gave me a framework for building software properly rather than just writing code that works, including user stories, accessibility, and planning an architecture that can scale. I drew on all of that when designing the app's learning path (Artifact 5). HLTH 230's focus on health informatics policy shaped our literature review, and next term's policy course is where I want to push that further.</p><figure class="phone">
+          <img src="./image/babbliLearningPath.png" alt="Babbli app learning path with numbered stops, some marked complete">
+          <figcaption><b>Artifact 5.</b> The Duolingo-style learning path I built for our app, Babbli. Each stop is a short practice activity a parent does with their child. Shows my own design work after the SLP feedback.</figcaption>
+        </figure></dd>
         <dt>Work and research</dt>
         <dd><p>This project also pushed me to reach out to professors of practice in the Faculty of Health, including Dr. Helen Chen and Dr. Plinio Morita, about pursuing an applied software project alongside a master's thesis rather than doing a purely theoretical thesis.</p></dd>
         <dt>Where I'm headed</dt>
