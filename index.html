@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bardia Parand: RE2 individual reflection</title>
+<meta name="description" content="How I developed public health communication and a second professional competency through the HLTH 480 Health Innovation Challenge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+
+<!--
+  AI DECLARATION
+  Page layout and CSS were generated with Claude (Anthropic).
+  The text is based on my own written answers about my experience; AI tools helped refine the wording, and I reviewed and edited it.
+  December 2026, Bardia Parand
+
+  HOW TO USE THIS SCAFFOLD
+- Each yellow box (class="todo") is a prompt. Replace the whole <p class="todo">...</p> with your own <p>...</p>.
+- Artifact images go in /images with the file names used below.
+- Target: about 1,000-1,500 words, captions not counted.
+- Before submitting, delete the ".todo" rules at the bottom of the <style> block.
+-->
+
+<style>
+:root{
+  --ink:#1D2B4F;
+  --paper:#F6F7F9;
+  --white:#FFFFFF;
+  --slate:#5B6478;
+  --line:#D9DDE6;
+  --sun:#F5C542;
+  --teal:#22706B;
+  --body:Literata, Georgia, serif;
+  --display:"Bricolage Grotesque", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.72}
+img{max-width:100%;display:block}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:2px}
+
+/* ---------- page frame: contents rail + reading column ---------- */
+.page{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:clamp(2rem,5vw,5rem);max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+.rail{position:sticky;top:0;align-self:start;padding:clamp(2.5rem,6vw,4.5rem) 0 2rem;font-family:var(--display)}
+.rail .who{font-weight:800;font-size:1.05rem;line-height:1.2;margin:0}
+.rail .course{color:var(--slate);font-size:.9rem;margin:.25rem 0 2rem}
+.rail nav ul{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.rail nav a{display:block;padding:.35rem 0 .35rem 1rem;margin-left:-2px;border-left:2px solid transparent;color:var(--slate);text-decoration:none;font-size:.95rem;line-height:1.35}
+.rail nav a:hover{color:var(--ink);border-left-color:var(--ink)}
+main{min-width:0;max-width:44rem}
+
+/* ---------- opening ---------- */
+.opening{padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,4vw,3rem)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6.5vw,4.25rem);line-height:1.02;letter-spacing:-.03em;margin:0 0 1.25rem}
+.lede{font-size:clamp(1.15rem,2.2vw,1.35rem);line-height:1.55;color:var(--slate);margin:0;max-width:36ch}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.25rem,5vw,3.5rem) 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(1.65rem,3.4vw,2.2rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 1.5rem}
+h3{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.25;margin:0 0 .35rem}
+p{margin:0 0 1.1rem;max-width:66ch}
+p:last-child{margin-bottom:0}
+
+/* ---------- the speech bubble: used only for competency definitions ---------- */
+.bubble{position:relative;background:var(--ink);color:var(--white);border-radius:1.75rem 1.75rem 1.75rem .35rem;padding:clamp(1.4rem,3vw,2rem) clamp(1.5rem,3.5vw,2.25rem);margin:0 0 2.75rem}
+.bubble::after{content:"";position:absolute;left:0;bottom:-1.1rem;width:1.6rem;height:1.2rem;background:var(--ink);clip-path:polygon(0 0,100% 0,0 100%)}
+.bubble p{font-size:clamp(1.1rem,2vw,1.25rem);line-height:1.6;max-width:none}
+.bubble cite{display:block;margin-top:.9rem;font-family:var(--display);font-style:normal;font-size:.9rem;color:#C5CCDC}
+
+/* ---------- examples ---------- */
+.example{padding:2rem 0 0}
+.example + .example{margin-top:1rem;border-top:1px dashed var(--line)}
+.context-line{font-family:var(--display);font-size:.95rem;color:var(--slate);margin:0 0 1rem}
+.context-line b{color:var(--ink);font-weight:600}
+figure{margin:1.5rem 0 0}
+figure img{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--white);border:1px solid var(--line);border-radius:6px}
+figcaption{font-family:var(--display);font-size:.9rem;line-height:1.5;color:var(--slate);margin-top:.6rem;padding-left:.85rem;border-left:3px solid var(--sun)}
+figcaption b{color:var(--ink)}
+
+/* ---------- before / after ---------- */
+.shift{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:6px;background:var(--white);margin:0 0 2rem}
+.shift > div{padding:1.4rem 1.5rem}
+.shift > div + div{border-left:1px solid var(--line);background:#FFFBEA}
+.shift h3{font-size:1.05rem;color:var(--slate)}
+.shift > div + div h3{color:var(--ink)}
+
+/* ---------- connections ---------- */
+dl.ties{margin:0}
+dl.ties dt{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:1.5rem 0 .35rem}
+dl.ties dt:first-child{margin-top:0}
+dl.ties dd{margin:0}
+
+/* ---------- references + footer ---------- */
+.refs{padding-left:1.25rem;font-size:.95rem}
+.refs li{margin-bottom:.65rem;padding-left:.25rem}
+footer{border-top:1px solid var(--line);padding:2rem 0 3.5rem;font-family:var(--display);font-size:.95rem;color:var(--slate)}
+footer p{margin:0 0 .4rem}
+
+@media (max-width:820px){
+  .page{grid-template-columns:1fr;gap:0}
+  .rail{position:static;padding-bottom:0}
+  .rail nav{display:none}
+  .shift{grid-template-columns:1fr}
+  .shift > div + div{border-left:0;border-top:1px solid var(--line)}
+}
+
+.guess{background:#FFF4C2;border-bottom:2px dotted #B8921A;padding:0 .15em}
+.bubble .guess{background:rgba(245,197,66,.25);color:#fff}
+/* ===== DRAFT HELPERS: delete these two rules before submitting ===== */
+.todo{background:#FFF4C2;border:1px dashed #B8921A;border-radius:4px;padding:.55rem .8rem;font-family:var(--display);font-size:.95rem;line-height:1.5;color:#5A460A}
+.bubble .todo{background:rgba(255,255,255,.12);border-color:#F5C542;color:#FFF4C2}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <aside class="rail">
+    <p class="who">Bardia Parand</p>
+    <p class="course">HLTH 480, RE2</p>
+    <nav aria-label="Contents">
+      <ul>
+        <li><a href="#context">Context</a></li>
+        <li><a href="#communication">Public health communication</a></li>
+        <li><a href="#competency">Collaboration</a></li>
+        <li><a href="#thinking">What changed in my thinking</a></li>
+        <li><a href="#connections">Connections and career</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main>
+
+    <header class="opening">
+      <h1>Sometimes the best thing is not diagnosis </h1>
+      <p class="lede">Going into this project, we wanted to build 
+        something technically impressive. Talking to the clinicians who 
+        actually work with these kids showed us that a simple daily habit 
+        helps families a lot more.</p>
+    </header>
+
+    <section id="context">
+      <h2>Context</h2>
+      <p>For HLTH 480, our group (Team Care) focused on supporting families 
+        whose children are stuck on waitlists for pediatric 
+        speech-language therapy (SLP). Rather than locking ourselves into rigid roles 
+        like "the developer" or "the writer," we shared most of the work. 
+        For example, beside completing the tasks, I built the Duolingo-style learning path
+        in our prototype, my teammates were constantly testing and critiquing it, 
+        and we all split the writing, PO1 poster design, and presentations across 
+        every deliverable.</p>
+    </section>
+
+    <section id="communication">
+      <h2>Public health communication</h2>
+
+      <blockquote class="bubble">
+        <p>The Core Competencies define this as communicating public health information 
+            orally and in writing, across different media, to diverse audiences. 
+            In practice, I realized that starts with listening. As undergrads, 
+            we were rarely the experts in the room, so communicating well meant going 
+            into conversations open to being corrected and letting what SLPs, partners, 
+            and classmates told us reshape our direction.</p>
+        <cite>Built on the Core Competencies for Public Health in Canada [1]</cite>
+      </blockquote>
+
+      <article class="example">
+        <h3>Learning that we had the wrong goal</h3>
+        <p class="context-line">
+            <b>Form:</b> spoken, through interviews and partner meetings &nbsp;&nbsp; 
+            <br>
+            <b>Audience:</b> SLPs and community partners</p>
+        <p>When we put together our interview questions, we followed Dr. Edith Law's 
+            advice on keeping them open-ended and non-leading so people wouldn't 
+            just tell us what we wanted to hear. My teammate Maryam ran the interview 
+            with the speech-language pathologists (SLPs), and during our in-class 
+            partner meetings, we took turns pitching ideas and taking notes on where 
+            our assumptions fell flat.</p>
+        <p>Initially, we wanted to build an app that tracked a child's jaw movements 
+            and acted almost like a diagnostic aid for SLPs. We assumed clinicians 
+            would want more data, but they pushed back pretty quickly. SLPs prefer 
+            observing a child's mouth movements directly, and an automated tool could 
+            easily reinforce the wrong motor habits. They also pointed out that building 
+            trust with a child is a big part of therapy that software can't replicate. 
+            (something not even our non-tech idea does). What they actually saw as a 
+            gap was the lack of structured, reliable guidance for parents trying 
+            to practice with their kids while sitting on a waitlist.</p>
+        <p>That feedback changed what we were building and how we talked about it. 
+            Instead of pitching a diagnostic tool that clinicians would have to 
+            double-check anyway, we pivoted toward helping families build a manageable 
+            practice routine at home. Giving parents an easy, encouraging reminder 
+            they would actually use with their kids ended up being far more valuable 
+            than trying to automate clinical judgment (Artifact 1).</p>
+        <figure>
+          <img src="./image/JawTrackingInitialThought.png" alt="Early jaw-tracking concept next to the final parent-led practice app">
+          <figcaption><b>Artifact 1.</b> Our early jaw-tracking idea inspired from other products (I personally showed this) </figcaption>
+        </figure>
+      </article>
+
+      <article class="example">
+        <h3>Presenting everything at Demo Day</h3>
+        <p class="context-line">
+            <b>Form:</b> spoken and visual &nbsp;&nbsp; 
+            <br>
+            <b>Audience:</b> SLP community partners, faculty and people from other fields</p>
+        <p>Originally, I came with the mindset that I am only 
+            supposed to cover the technical side of our 
+            prototype at Demo Day. Because most of our group 
+            had to step away to evaluate other teams' projects, 
+            it ended up being just me and one teammate running 
+            the booth, so we both had to pitch the entire project: 
+            the background problem, the literature, both parts of 
+            our solution, and how they work together.</p>
+        <p>I leaned heavily on the structure we practiced in 
+            class—framing the problem clearly, using plain 
+            language, and keeping a logical flow. I walked 
+            people through why waitlist delays matter using 
+            evidence from the literature, what existing 
+            approaches get wrong, and how our app and parent 
+            workshops reinforce each other. The crowd ranged 
+            from SLPs who knew the clinical space inside out 
+            to visitors with zero healthcare background, so 
+            I had to adjust how much detail I gave on the fly. 
+            Being able to hold my own when the SLP partners 
+            asked tough follow-up questions was honestly one 
+            of the best moments of the term for me (Artifact 2).</p>
+        <figure>
+          <img src="./image/mePresenting.png" alt="Bardia presenting at Demo Day">
+          <figcaption><b>Artifact 2.</b> <span class="guess">
+            Me presenting at Demo Day.</span> Shows spoken communication to a mixed audience.</figcaption>
+        </figure>
+      </article>
+
+      <article class="example">
+        <h3>Pitching to partners and making the PO1 poster</h3>
+        <p class="context-line"><b>Form:</b> spoken and visual &nbsp;&nbsp; <b>Audience:</b> community partners, TAs and other teams</p>
+        <p>Leading up to Demo Day, we did in-class pitches and 
+            put together our PO1 poster. Each of us presented our 
+            own section and tracked what confused people or what TAs 
+            and other groups suggested changing, alongside the inline 
+            comments we got on our D and P deliverables. Designing the 
+            poster forced us to cut out a lot of background detail so 
+            someone walking by could grasp the point quickly. Writing 
+            for a short attention span made it obvious how much of our 
+            early drafts was really just extra detail we wanted to include 
+            for ourselves (Artifact 3).</p>
+        <figure>
+          <img src="./image/posterPicture.png" alt="Team Care PO1 poster">
+          <figcaption><b>Artifact 3.</b> <span class="guess">Our PO1 poster. I worked on tech solutions and non-tech solution.</span>.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section id="competency">
+      <h2>Collaboration</h2>
+
+      <blockquote class="bubble">
+        <p>Collaboration means working with others toward a shared 
+            goal and taking collective responsibility for the outcome. 
+            To me, that comes down to accountability—not just hitting 
+            due dates on a calendar, but being reliable to the people 
+            counting on your part of the work.</p>
+        <cite>Source: <span class="guess">HLTH 480 table of professional skills and behaviours</span> [2]</cite>
+      </blockquote>
+
+      <article class="example">
+        <h3>Staying on time because we agreed to</h3>
+        <p>Before T1, we walked around the room to look at posters listing values like "data" and "humility" and picked the ones we wanted to prioritize as a group. That helped set expectations early, and in T1 we wrote a team agreement focused on showing up to meetings and getting drafts done on time. Every Monday—two or three days before our actual deadlines—we read through everyone's sections in the shared doc together and suggested edits.</p>
+        <p>I ended up testing that agreement right at the start of the term. I had just started working full-time as a developer, and between onboarding, sprint planning, and learning JSX from scratch as a health student, I missed our first team meeting. I apologized right away, promised to still finish my section early and tag the group for review, and then fixed the scheduling conflict so it wouldn't happen again. I talked to my manager about catching up on recorded work meetings asynchronously and blocked off dedicated hours for HLTH 480 each week. After that first week, I hit all my internal deadlines and made a habit of flagging blockers early instead of waiting until the night before (Artifact 4).</p>
+        <figure>
+          <img src="image/T1Notes.png" alt="Team agreement from T1 and weekly meeting notes">
+          <figcaption><b>Artifact 4.</b> <span class="guess">Our T1 team agreement and a Monday check-in doc.</span> Shows collaboration and accountability.</figcaption>
+        </figure>
+      </article>
+
+      <article class="example">
+        <h3>Showing up for a teammate</h3>
+        <p>For the most part, our group ran smoothly, so major conflicts rarely 
+            came up. When one teammate had to deal with a family matter and 
+            step back from classes temporarily, our first instinct was checking 
+            in on how they were doing rather than worrying about their part of the 
+            assignment. We caught them up on missed meetings, shared resources, and 
+            covered what needed to get done so they had some breathing room.</p>
+
+        <p>We backed each other up in smaller ways too. 
+            During Demo Day, my co-presenter got tied up 
+            answering back-to-back questions from visitors 
+            and couldn't get to their feedback forms, so I stepped 
+            in to cover those. Earlier in the term, I treated group 
+            work pretty transactionally: finish my section, review 
+            everyone else's, leave comments, and move on. By the end of the 
+            fall, we had genuinely become friends, and helping each other 
+            out felt natural rather than like an obligation 
+            (No pictures provided because of confidentiality. Hope you understand).</p>
+      </article>
+    </section>
+
+    <section id="thinking">
+      <h2>What changed in my thinking</h2>
+      <div class="shift">
+        <div>
+          <h3>I assumed</h3>
+          <p>The best solution is usually the most technically advanced one. Building an AI tool to help diagnose speech issues felt like the obvious way to add value for SLPs. I also assumed that as an undergraduate student, my coursework wouldn't have much reach outside the classroom.</p>
+        </div>
+        <div>
+          <h3>Now I think</h3>
+          <p>Complexity doesn't automatically make a tool useful. Often, a straightforward reminder system that helps families build a consistent habit does more good than sophisticated tech. I also see now that class projects can tackle real gaps if you actually listen to the people affected.</p>
+        </div>
+      </div>
+      <h3>Where I struggled</h3>
+      <p>The hardest part of the term was managing my workload. I was taking six major courses while working full-time to support myself and my family, and I still wanted grades in the high 90s. What kept me afloat was setting a strict weekly contract with myself and mapping out my schedule every weekend before the week started.</p>
+      <h3>What I'd do differently</h3>
+      <p>I wouldn't take six courses on top of a full-time job again. I got through it, but the constant stress wasn't worth it, and having a lighter course load would have let me bring more energy to my team.</p>
+    </section>
+
+    <section id="connections">
+      <h2>Connections and career</h2>
+      <dl class="ties">
+        <dt>Other courses</dt>
+        <dd><p>CS 430 gave me a framework for building software properly rather than just writing code that works—things like user stories, accessibility, and planning an architecture that can scale. I drew on all of that when designing the app's learning path. HLTH 230 also helped, especially its focus on health informatics policy, which shaped our literature review and came up during our Demo Day Q&amp;A. Next term I'm taking a dedicated policy course, and I want to explore how grassroots tools like ours connect to broader health policy.</p></dd>
+        <dt>Work and research</dt>
+        <dd><p>This project also pushed me to reach out to professors of practice in the Faculty of Health, including Dr. Helen Chen and Dr. Plinio Morita, about pursuing an applied software project alongside a master's thesis rather than doing a purely theoretical thesis. Working directly with community partners made me realize I want my graduate work to build practical tools that help underserved families.</p></dd>
+        <dt>Where I'm headed</dt>
+        <dd><p>Long term, I'm aiming for medicine (fingers crossed, hopefully infectious disease) while keeping a master's open as another way into public health. Whether I'm in a clinic or working on health systems, the two habits I practised here carry over directly. Humility means listening closely to patients instead of assuming one standard fix fits everyone, and accountability means following through reliably for both patients and the team around me.</p></dd>
+      </dl>
+    </section>
+
+    <section id="references">
+      <h2>References</h2>
+      <ol class="refs">
+        <li>Public Health Agency of Canada. (2008). <em>Core competencies for public health in Canada: Release 1.0</em>. Public Health Agency of Canada.</li>
+        <li><span>
+            Yessis, J., & Law, E. (2026). Table of professional skills and behaviours [Course handout, HLTH 480]. LEARN, University of Waterloo.
+        </span></li>
+      </ol>
+    </section>
+
+    <footer>
+      <p><a href="https://www.linkedin.com/in/bardia-parand-116248220/">LinkedIn</a>, <a href="mailto:bparand@uwaterloo.ca">bparand@uwaterloo.ca</a>, <a href="https://ilareste.github.io/HLTH480-RE1/">RE1 career goal summary</a></p>
+      <p>University of Waterloo, HLTH 480, Fall 2026</p>
+    </footer>
+
+  </main>
+</div>
+
+</body>
+</html>
